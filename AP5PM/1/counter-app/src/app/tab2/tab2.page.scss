@@ -12,6 +12,21 @@ ion-list,
   gap: 1rem;
 }
 
+.value-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+.history-header p,
+.value-summary p {
+  margin: 0.25rem 0;
+}
+
+.value-summary strong {
+  color: var(--ion-color-dark);
+}
+
 .state-message {
   color: var(--ion-color-medium);
   text-align: center;
